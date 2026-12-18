@@ -16,7 +16,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          repository: keseran/calmgladx-site-src
+          repository: CalmGladX/calmgladx-site-src
           ssh-key: ${{ secrets.SOURCE_DEPLOY_KEY }}
           path: src
           persist-credentials: false
