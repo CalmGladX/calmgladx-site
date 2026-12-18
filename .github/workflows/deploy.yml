@@ -20,7 +20,7 @@ jobs:
           ssh-key: ${{ secrets.SOURCE_DEPLOY_KEY }}
           path: src
           persist-credentials: false
-      - run: mkdir site && cp src/index.html src/privacy.html src/style.css site/
+      - run: mkdir site && cp src/index.html src/privacy.html src/style.css src/app-ads.txt site/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
